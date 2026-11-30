@@ -1,3 +1,7 @@
 name = "openrouter-relay"
 main = "worker.js"
 compatibility_date = "2026-01-01"
+
+[observability.logs]
+enabled = true
+invocation_logs = true
